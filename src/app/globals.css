@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: #07070b;
+    color: #f5f7fb;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  body {
+    background-image:
+      radial-gradient(
+        ellipse 80% 60% at 50% -10%,
+        rgba(0, 229, 255, 0.08),
+        transparent 60%
+      ),
+      radial-gradient(
+        ellipse 60% 50% at 90% 10%,
+        rgba(177, 74, 255, 0.06),
+        transparent 60%
+      );
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(0, 229, 255, 0.35);
+    color: white;
+  }
+}
+
+@layer utilities {
+  .text-glow-cyan {
+    text-shadow: 0 0 14px rgba(0, 229, 255, 0.45);
+  }
+  .text-glow-purple {
+    text-shadow: 0 0 14px rgba(177, 74, 255, 0.45);
+  }
+}
